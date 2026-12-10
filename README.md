@@ -82,3 +82,9 @@ git log --oneline
 
 Do your own review and changes in that checkout before publishing. No public
 repository or employer submission is created by these steps.
+
+### Screenshots
+
+[Desktop dashboard](docs/dashboard.png) · [Mobile dashboard](docs/mobile.png)
+
+Captured from the running app against PostgreSQL with synthetic demo data.
