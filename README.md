@@ -67,3 +67,18 @@ The API suite covers auth, bcrypt storage, reading creation/edit/deletion, inval
 5. Sign out, register with a fresh test account, and show the empty journal as an isolation example.
 
 Use only demo values. For a hiring submission, review and run the code yourself, follow the employer's AI-use rules, and be clear about assistance if asked.
+
+## Source archive and Git history
+
+The delivered ZIP can be extracted and run directly. It also contains
+`Sweety-history.bundle`. To keep the version history in a Git checkout,
+open a terminal in the extracted folder and run:
+
+```sh
+git clone Sweety-history.bundle sweety-repo
+cd sweety-repo
+git log --oneline
+```
+
+Do your own review and changes in that checkout before publishing. No public
+repository or employer submission is created by these steps.
